@@ -1,8 +1,8 @@
-# Tagasiside ja _Issue_’ide esitamise juhend
+# Tagasiside ja _Issue_’de esitamise juhend
 
-Eesti andmekirjelduse standardi haldus ja muudatuste sissetoomine käib ametlikult läbi _GitHub_ keskkonna. Seega kõik ettepanekud, veaparandused ja täpsustused standardi kohta on oodatud [_GitHub Issue_](https://github.com/e-gov/Andmekirjelduse-Standard/issues)’ide kaudu.
+Eesti andmekirjelduse standardi haldus ja muudatuste sissetoomine käib ametlikult läbi _GitHub_'i keskkonna. Seega kõik ettepanekud, veaparandused ja täpsustused standardi kohta on oodatud [_GitHub Issue_](https://github.com/e-gov/Andmekirjelduse-Standard/issues)’de kaudu.
 
-**Tagasiside andmiseks on vaja olla registreeritud _GitHub_'i kasutajaks.** Seda saab teha GitHub'i avalehel, klikates **Sign up for GitHub** nupul.
+**Tagasiside andmiseks peab olema registreeritud _GitHub_'i kasutajaks.** Seda saab teha GitHub'i avalehel, klikates nupul **Sign up for GitHub**.
 
 ## Meelespea enne _issue_ loomist
 
@@ -15,9 +15,9 @@ Eesti andmekirjelduse standardi haldus ja muudatuste sissetoomine käib ametliku
 
 ## _Issue_ vaade
 
-Jõudes [_Issues_](https://github.com/e-gov/Andmekirjelduse-Standard/issues) lehele, on üleval paremal nurgas roheline nupp **New Issue**. Uue issue loomiseks tuleb seda vajutada.
+Jõudes lehele [_Issues_](https://github.com/e-gov/Andmekirjelduse-Standard/issues), on üleval paremal nurgas roheline nupp **New Issue**. Uue _issue_ loomiseks vajuta sellele nupule.
 
-Joonisel on kujutatud avanev _Issue_ vaade.
+Joonisel on kujutatud avanev _issue_ vaade.
 ![issueguidenew](https://github.com/user-attachments/assets/bec3cd36-9841-41db-be24-1509eef7141b)
 
 Hea _Issue_ koostamiseks palume pöörata tähelepanu kõigile järgnevatele väljadele ja neid täita vastavalt juhistele.
