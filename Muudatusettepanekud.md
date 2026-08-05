@@ -1,6 +1,6 @@
 Sellel lehel on koondatud andmekirjelduse standardile esitatud muudatusettepanekud ning nende menetlemise ja rakendamise hetkeseis.
 
-## "Muudatusettepaneku esitamine
+## Muudatusettepaneku esitamine
 
 Uue muudatusettepaneku või veaparanduse esitamine käib [GitHub Issues](https://github.com/e-gov/Andmekirjelduse-Standard/issues) kaudu. Juhend selle toimingu tegemiseks asub [siin](https://github.com/e-gov/Andmekirjelduse-Standard/wiki/Tagasiside-esitamine).
 
