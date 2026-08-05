@@ -48,5 +48,5 @@ Staatus näitab ettepaneku menetlemise etappi. Otsus näitab, millisele sisulise
 ## Avaldatud muudatusettepanekud
 
 | ID | Esitatud | Esitaja või allikas | Koht standardis | Muudatusettepanek | Otsus | Staatus | Teostus või otsuse põhjendus | Avaldatud versioon |
-| - | - | - | - | - | - | - | - | - | - |
-| ME-2025-001 | AAAA-KK-PP | Asutus või isik | Peatükk, olem ja atribuut | Ettepaneku lühikirjeldus | Otsustamata | Uus | Täidetakse pärast lahenduse kokkuleppimist | Määramata | AAAA-KK-PP |
+| - | - | - | - | - | - | - | - | - |
+| ME-2025-001 | AAAA-KK-PP | Asutus või isik | Peatükk, olem ja atribuut | Ettepaneku lühikirjeldus | Otsustamata | Uus | Täidetakse pärast lahenduse kokkuleppimist | Määramata |
