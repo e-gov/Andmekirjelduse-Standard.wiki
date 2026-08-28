@@ -78,6 +78,7 @@ Staatus näitab ettepaneku menetlemise etappi. Otsus näitab, millisele sisulise
 | ME-2025-036 | 2025-03-21 | Karina Kasemaa | 3.3 "seotud sõnastiku URI" | "Ei saa Uis valida. Seos tekib automaatselt läbi terminite seoste + seos tekib andmesõnastiku poolt" | Otsustamata | Hindamisel | Täidetakse pärast lahenduse kokkuleppimist | Järgmine | 2026-08-19 |
 | ME-2025-037 | 2025-03-21 | Karina Kasemaa | 3.3 Ärisõnastiku termini kirjeldus | "Küsimus: Kas termin ise on kohustuslik? Peab olema vähemalt üks termin sõnastikus?" | Otsustamata | Hindamisel | Täidetakse pärast lahenduse kokkuleppimist | Järgmine | 2026-08-19 |
 | ME-2025-038 | 2025-04-28 | Ele-Merike Pärtel | 3.3 "seotud termin" | "P8 näitab, et seos võib olla mitme terminiga. P 8.1 täpsustab neist ühe termini seost, sealt peaks korduvus olema 1..1?" | Otsustamata | Hindamisel | Täidetakse pärast lahenduse kokkuleppimist | Järgmine | 2026-08-19 |
+| ME-2025-039 | 2025-08-28 | Standardi haldus | 1.3.1 Komponendid ja olemid; 1.3.7 Andmetabel; 1.3.8 Andmeelement; 2.6 Andmebaasi tabeli kirjeldus; 2.7 Andmeelemendi kirjeldus | Selgitada, kas andmetabel peab jääma andmekirjelduse standardis eraldi olemiks või tuleks tabelit käsitleda andmestiku või andmeelemendi tehnilise kirjelduse osana. | Otsustamata | Hindamisel | Täidetakse pärast lahenduse kokkuleppimist | Järgmine | 2026-08-28 |
 
 
 ## Avaldatud muudatusettepanekud
